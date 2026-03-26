@@ -1,0 +1,72 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+# Codex auto-ignore: large files (>=95MB)
+Threshold: 95MB (generated)
+*.7z
+*.cer
+*.crt
+*.db
+*.h5
+*.key
+*.pem
+*.pkl
+*.pt
+*.pth
+*.rar
+*.sqlite*
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+.env
+.env.*
+.flutter-plugins/
+.next/
+android/.gradle/
+coverage/
+dist/
+ios/Pods/
+node_modules/
+out/
+# Large files to ignore (exact paths)
